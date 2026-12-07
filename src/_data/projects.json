@@ -23250,5 +23250,179 @@
     "apis": [
       "Google Maps API"
     ]
+  },
+  {
+    "name": "Delta World Fare Map",
+    "description": "Maps round-trip fares with Google Travel Explore. Select a destination to compare outbound and return flights on Google Flights.",
+    "author": "Bennett Landman",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/BennettLandman/DeltaWorldFareMap",
+    "tags": [
+      "flights",
+      "maps",
+      "price-comparison"
+    ],
+    "apis": [
+      "Google Travel Explore API",
+      "Google Flights API"
+    ]
+  },
+  {
+    "name": "FaceID Blockchain Pipeline",
+    "description": "Finds possible image matches with Google Lens and logs the result in a tamper-evident ledger. Confirming someone’s identity requires separate evidence.",
+    "author": "Mohammed Zaahid Yassin and Mamunuri Sri Harshith",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/Mohammed-Zaahid-Yassin/faceID-blockchain-pipeline",
+    "tags": [
+      "image-search",
+      "verification",
+      "blockchain"
+    ],
+    "apis": [
+      "Google Lens API"
+    ]
+  },
+  {
+    "name": "VayuShield",
+    "description": "Looks up a place on Google Maps and links to a satellite view at its coordinates. Air-quality readings come from Open-Meteo.",
+    "author": "Mohammed Faizal M",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/faizalmd2603/VayuShield",
+    "hostedUrl": "https://vayushield-nine.vercel.app/",
+    "tags": [
+      "environment",
+      "maps"
+    ],
+    "apis": [
+      "Google Maps API"
+    ]
+  },
+  {
+    "name": "Khabri",
+    "description": "Monitors Google Search for keywords in Indian exam, recruitment, and scholarship notices so students can track deadlines.",
+    "author": "Rishab Chandgothia",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/rishab11250/Khabri",
+    "tags": [
+      "education",
+      "monitoring",
+      "scholarships"
+    ],
+    "apis": [
+      "Google Search API"
+    ]
+  },
+  {
+    "name": "FareHunt",
+    "description": "Adds estimated train or bus costs from Heidelberg to each departure airport to compare the total cost of flights to Tunisia.",
+    "author": "Ilyes Saouak",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/ilyesaouak/farehunt",
+    "hostedUrl": "https://farehunt-hazel.vercel.app/",
+    "tags": [
+      "flights",
+      "transport",
+      "price-comparison"
+    ],
+    "apis": [
+      "Google Flights API"
+    ]
+  },
+  {
+    "name": "IDEORA",
+    "description": "Builds a market report for a local business idea using Google Search results, nearby competitors on Google Maps, and customer reviews.",
+    "author": "K.V Sai Charitha, Noorein Sadaf, Savitri Guthedar, and Vrunda Kulkarni",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/noorein456/Ideora",
+    "hostedUrl": "https://ideora-ten.vercel.app/",
+    "tags": [
+      "market-research",
+      "local-business",
+      "reviews"
+    ],
+    "apis": [
+      "Google Search API",
+      "Google Maps API",
+      "Google Maps Reviews API"
+    ]
+  },
+  {
+    "name": "RigRate",
+    "description": "Compares electronics offers from Google Shopping and looks up retailer links. PC builders can check whether parts fit together and stay within budget.",
+    "author": "Yash Prajapati",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/yashprajapati6078-jpg/price_comparssion",
+    "hostedUrl": "https://price-comparssion-4.onrender.com/",
+    "tags": [
+      "electronics",
+      "price-comparison",
+      "hardware"
+    ],
+    "apis": [
+      "Google Shopping API",
+      "Google Immersive Product API"
+    ]
+  },
+  {
+    "name": "AI Flight Assistant",
+    "description": "Takes a flight request in plain English, asks for missing trip details, and looks up fares on Google Flights.",
+    "author": "Naveen Kumar",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/Naveen2504-snk/flight-agent",
+    "tags": [
+      "flights",
+      "travel",
+      "ai-agents"
+    ],
+    "apis": [
+      "Google Flights API"
+    ]
+  },
+  {
+    "name": "ShopMate AI",
+    "description": "Finds Google Shopping offers within a shopper’s budget and looks up merchant links for comparing prices across stores.",
+    "author": "Ishant Chandra Dutta",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/IshantDutta/AI-shopping-assistant",
+    "hostedUrl": "https://ai-shopping-assistant-sable.vercel.app/",
+    "tags": [
+      "shopping",
+      "price-comparison",
+      "budgeting"
+    ],
+    "apis": [
+      "Google Shopping API",
+      "Google Product API"
+    ]
+  },
+  {
+    "name": "Apollo N",
+    "description": "Uses lunar news from Google News and reference pages from Google Search to write playable missions for a Moon exploration game.",
+    "author": "Gaurab Chhetri and team",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/gauravfs-14/apollo-n",
+    "tags": [
+      "gaming",
+      "space",
+      "news"
+    ],
+    "apis": [
+      "Google News API",
+      "Google Search API"
+    ]
+  },
+  {
+    "name": "Price Scout",
+    "description": "Groups Google Shopping offers for the same product so shoppers can compare prices across stores.",
+    "author": "Alda Gonçalves",
+    "dateAdded": "2026-12-07",
+    "githubUrl": "https://github.com/aldamonique/price-scout-ai",
+    "tags": [
+      "shopping",
+      "price-comparison"
+    ],
+    "apis": [
+      "Google Shopping API"
+    ]
   }
 ]
